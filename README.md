@@ -37,7 +37,7 @@ const sathvik = {
 };
 ```
 
-<hr />
+
 
 [Portfolio](https://legendsat18.vercel.app/) · [GitHub](https://github.com/Sathvik18M) · [LinkedIn](https://www.linkedin.com/in/sathvik-m18/) · [Gmail](mailto:sathvikm18@gmail.com) · [Repositories](https://github.com/Sathvik18M?tab=repositories) · [RescueLoop AI](https://github.com/Sathvik18M/RESCUELOOP-AI) · [F1 Predictions](https://github.com/Sathvik18M/F1_prediction-python)
 
