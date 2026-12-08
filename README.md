@@ -1,4 +1,6 @@
-<h2>Hi there, I'm <img src="./assets/minecraft-steve.gif" width="38" height="50" alt="Minecraft Steve waving" /></h2>
+<h2>Hi there, I'm <img src="./assets/minecraft-steve.gif" width="38" height="50" alt="Minecraft Steve waving" /><div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Full-Stack+Web+%26+Mobile+Developer;IoT+Hardware+Prototyper;Hackathon+Builder+%26+Security+Enthusiast" alt="Typing SVG" />
+</div></h2>
 
 <img align="right" src="./assets/boy-developer.gif" width="280" alt="Animated pixel boy developer typing at a laptop" />
 
