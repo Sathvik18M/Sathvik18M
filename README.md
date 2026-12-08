@@ -1,5 +1,5 @@
 <h2>Hi there, I'm <img src="./assets/minecraft-steve.gif" width="38" height="50" alt="Minecraft Steve waving" /><div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=SATHVIK_M;Web+%26+App+Developer;IoT+Hardware+Prototyper;Hackathon+Builder+%26" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=SATHVIK_M;Web+%26+App+Developer;IoT+Hardware+Prototyper;Hackathon+Builder+%26" alt="Typing SVG" >
 </div></h2>
 
 <img align="right" src="./assets/boy-developer.gif" width="280" alt="Animated pixel boy developer typing at a laptop" />
@@ -37,7 +37,7 @@ const sathvik = {
 };
 ```
 
-
+<hr />
 
 [Portfolio](https://legendsat18.vercel.app/) · [GitHub](https://github.com/Sathvik18M) · [LinkedIn](https://www.linkedin.com/in/sathvik-m18/) · [Gmail](mailto:sathvikm18@gmail.com) · [Repositories](https://github.com/Sathvik18M?tab=repositories) · [RescueLoop AI](https://github.com/Sathvik18M/RESCUELOOP-AI) · [F1 Predictions](https://github.com/Sathvik18M/F1_prediction-python)
 
